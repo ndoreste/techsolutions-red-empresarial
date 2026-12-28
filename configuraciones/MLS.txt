@@ -133,10 +133,12 @@ router ospf 1
  passive-interface Vlan10
  passive-interface Vlan20
  passive-interface Vlan30
+ passive-interface Vlan40
  network 10.0.0.0 0.0.0.3 area 0
  network 192.168.10.0 0.0.0.255 area 0
  network 192.168.20.0 0.0.0.255 area 0
  network 192.168.30.0 0.0.0.255 area 0
+ network 192.168.40.0 0.0.0.255 area 0
 !
 ip classless
 !

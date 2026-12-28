@@ -2,7 +2,7 @@
 
 | Equipo | Router ID | Redes anunciadas | Interfaces pasivas |
 |---|---|---|---|
-| MLS | 1.1.1.1 | 10.0.0.0/30, 192.168.10.0/24, 192.168.20.0/24, 192.168.30.0/24 | Vlan10, Vlan20, Vlan30 |
+| MLS | 1.1.1.1 | 10.0.0.0/30, 192.168.10.0/24, 192.168.20.0/24, 192.168.30.0/24, 192.168.40.0/24 | Vlan10, Vlan20, Vlan30, Vlan40 |
 | R1 | 2.2.2.2 | 10.0.0.0/30 | ninguna |
 
 ## Vecindad
@@ -15,6 +15,7 @@ R1 y MLS llegan al estado FULL por el enlace 10.0.0.0/30. MLS es BDR y R1 DR.
 O 192.168.10.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
 O 192.168.20.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
 O 192.168.30.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
+O 192.168.40.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
 ```
 
 ## Explicación
@@ -32,5 +33,5 @@ O 192.168.30.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
 ## Comandos de verificación
 
 - `show ip ospf neighbor` en MLS y R1: estado FULL.
-- `show ip route` en R1: tres rutas O hacia las VLAN.
+- `show ip route` en R1: cuatro rutas O hacia las VLAN.
 - `show ip protocols` en MLS: redes anunciadas e interfaces pasivas.
