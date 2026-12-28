@@ -121,6 +121,12 @@ interface Vlan30
  mac-address 0001.c900.b103
  ip address 192.168.30.1 255.255.255.0
 !
+interface Vlan40
+ description RRHH
+ mac-address 0001.c900.b104
+ ip address 192.168.40.1 255.255.255.0
+ ip helper-address 192.168.30.20
+!
 router ospf 1
  router-id 1.1.1.1
  log-adjacency-changes
