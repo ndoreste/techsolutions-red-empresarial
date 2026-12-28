@@ -27,6 +27,8 @@ interface FastEthernet0/3
  switchport mode access
 !
 interface FastEthernet0/4
+ switchport access vlan 40
+ switchport mode access
 !
 interface FastEthernet0/5
 !
@@ -67,7 +69,7 @@ interface FastEthernet0/22
 interface FastEthernet0/23
 !
 interface FastEthernet0/24
- switchport trunk allowed vlan 30
+ switchport trunk allowed vlan 30,40
  switchport mode trunk
 !
 interface GigabitEthernet0/1
