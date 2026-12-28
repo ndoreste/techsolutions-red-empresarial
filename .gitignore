@@ -1,0 +1,11 @@
+# Temporales de Packet Tracer y del sistema
+*.pkt.bak
+*~
+~$*
+Thumbs.db
+.DS_Store
+Desktop.ini
+# Nunca publicar credenciales
+*.key
+*.pem
+.env

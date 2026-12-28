@@ -1,0 +1,15 @@
+# Direccionamiento
+
+| Segmento | Red | Puerta de enlace |
+|---|---|---|
+| VLAN 10 · Administración | 192.168.10.0/24 | 192.168.10.1 |
+| VLAN 20 · Ventas | 192.168.20.0/24 | 192.168.20.1 |
+| VLAN 30 · Servicios | 192.168.30.0/24 | 192.168.30.1 |
+| Enlace R1 - MLS | 10.0.0.0/30 | R1: 10.0.0.2 · MLS: 10.0.0.1 |
+
+| Servidor | Dirección fija |
+|---|---|
+| DNS | 192.168.30.10 |
+| DHCP | 192.168.30.20 |
+
+Todos los clientes reciben su configuración por DHCP.

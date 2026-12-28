@@ -1,0 +1,13 @@
+# Topología
+
+Descripción de la red: red de TechSolutions con un switch multicapa como núcleo.
+
+| Origen | Puerto | Destino | Puerto |
+|---|---|---|---|
+| R1 | G0/0 | MLS | G0/1 |
+| MLS | Fa0/1 | PC-Admin | Fa0 |
+| MLS | Fa0/2 | PC-Ventas | Fa0 |
+| MLS | Fa0/24 | SW1 | Fa0/24 (trunk) |
+| SW1 | Fa0/1 | SRV-DHCP | Fa0 |
+| SW1 | Fa0/2 | SRV-DNS | Fa0 |
+| SW1 | Fa0/3 | PC-SRV | Fa0 |
