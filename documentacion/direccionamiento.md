@@ -13,3 +13,11 @@
 | DHCP | 192.168.30.20 |
 
 Todos los clientes reciben su configuración por DHCP.
+
+## Rangos repartidos por DHCP
+
+| VLAN | Primera dirección | Máximo de clientes |
+|---|---|---|
+| 10 | 192.168.10.50 | 100 |
+| 20 | 192.168.20.50 | 100 |
+| 30 | 192.168.30.50 | 100 |
