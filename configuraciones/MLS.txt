@@ -87,7 +87,7 @@ interface FastEthernet0/22
 interface FastEthernet0/23
 !
 interface FastEthernet0/24
- switchport trunk allowed vlan 30
+ switchport trunk allowed vlan 30,40
  switchport trunk encapsulation dot1q
  switchport mode trunk
 !
@@ -121,16 +121,24 @@ interface Vlan30
  mac-address 0001.c900.b103
  ip address 192.168.30.1 255.255.255.0
 !
+interface Vlan40
+ description RRHH
+ mac-address 0001.c900.b104
+ ip address 192.168.40.1 255.255.255.0
+ ip helper-address 192.168.30.20
+!
 router ospf 1
  router-id 1.1.1.1
  log-adjacency-changes
  passive-interface Vlan10
  passive-interface Vlan20
  passive-interface Vlan30
+ passive-interface Vlan40
  network 10.0.0.0 0.0.0.3 area 0
  network 192.168.10.0 0.0.0.255 area 0
  network 192.168.20.0 0.0.0.255 area 0
  network 192.168.30.0 0.0.0.255 area 0
+ network 192.168.40.0 0.0.0.255 area 0
 !
 ip classless
 !

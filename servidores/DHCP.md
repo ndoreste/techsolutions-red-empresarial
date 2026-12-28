@@ -14,12 +14,13 @@
 | ADMIN | 192.168.10.0/24 | 192.168.10.1 | 192.168.30.10 | 192.168.10.50 | 100 |
 | VENTAS | 192.168.20.0/24 | 192.168.20.1 | 192.168.30.10 | 192.168.20.50 | 100 |
 | SERVICIOS | 192.168.30.0/24 | 192.168.30.1 | 192.168.30.10 | 192.168.30.50 | 100 |
+| RRHH | 192.168.40.0/24 | 192.168.40.1 | 192.168.30.10 | 192.168.40.50 | 100 |
 
 Las direcciones por debajo de .50 quedan reservadas para puertas de enlace y servidores.
 
 ## DHCP Relay
 
-En MLS, las interfaces VLAN 10 y 20 llevan `ip helper-address 192.168.30.20`, porque la petición DHCP es una difusión y no pasa de una red a otra. La VLAN 30 no lo necesita: el servidor está en la misma subred y recibe la difusión directamente.
+En MLS, las interfaces VLAN 10, 20 y 40 llevan `ip helper-address 192.168.30.20`, porque la petición DHCP es una difusión y no pasa de una red a otra. La VLAN 30 no lo necesita: el servidor está en la misma subred y recibe la difusión directamente.
 
 ## Problema encontrado
 
