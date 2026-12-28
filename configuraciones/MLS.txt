@@ -6,6 +6,16 @@ no service password-encryption
 !
 hostname MLS
 !
+! Definicion de las VLAN. IOS las guarda aparte (vlan.dat) y show running-config no las muestra.
+vlan 10
+ name ADMINISTRACION
+vlan 20
+ name VENTAS
+vlan 30
+ name SERVICIOS
+vlan 40
+ name RRHH
+!
 !
 no profinet
 !
