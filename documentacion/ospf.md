@@ -28,3 +28,9 @@ O 192.168.30.0/24 [110/2] via 10.0.0.1, GigabitEthernet0/0
 **Por qué en la tabla de MLS sus redes no salen como OSPF.** Las tiene directamente conectadas (letra C). Una red conectada tiene distancia administrativa 0 y gana a cualquier ruta OSPF (110). Las anuncia a R1, que sí las ve con la letra O.
 
 **Interfaces pasivas.** En las VLAN de usuarios no hay ningún router, así que MLS anuncia esas redes pero no envía saludos por ellas.
+
+## Comandos de verificación
+
+- `show ip ospf neighbor` en MLS y R1: estado FULL.
+- `show ip route` en R1: tres rutas O hacia las VLAN.
+- `show ip protocols` en MLS: redes anunciadas e interfaces pasivas.
