@@ -1,6 +1,6 @@
 # Topología
 
-Descripción de la red: red de TechSolutions con un switch multicapa como núcleo, el departamento de Administración en la VLAN 10 el de Ventas en la VLAN 20 y el de Recursos Humanos en la VLAN 40.
+Descripción de la red: red de TechSolutions con un switch multicapa como núcleo, el departamento de Administración en la VLAN 10, el de Ventas en la VLAN 20 y el de Recursos Humanos en la VLAN 40.
 
 | Origen | Puerto | Destino | Puerto |
 |---|---|---|---|
