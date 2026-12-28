@@ -17,9 +17,10 @@ El dominio `.local` se usa solo con fines educativos.
 
 ## Pruebas
 
-`ping empresa.local` y `ping dhcp.local` resuelven desde Administración, Ventas y Servicios.
+`ping empresa.local` y `ping dhcp.local` resuelven desde Administración, Ventas, Servicios y Recursos Humanos.
 
 ![Registros](../evidencias/11_dns_registros.jpg)
 ![Administración](../evidencias/15_admin_pruebas_b.jpg)
 ![Ventas](../evidencias/18_ventas_pruebas_b.jpg)
 ![Servicios](../evidencias/21_srv_pruebas_b.jpg)
+![Recursos Humanos](../evidencias/35_rrhh_pruebas_b.jpg)

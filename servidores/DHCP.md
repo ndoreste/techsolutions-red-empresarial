@@ -33,3 +33,5 @@ Packet Tracer crea un pool `serverPool` que no se puede borrar y que apunta a la
 ![PC-Admin](../evidencias/13_admin_dhcp.jpg)
 ![PC-Ventas](../evidencias/16_ventas_dhcp.jpg)
 ![PC-SRV](../evidencias/19_srv_dhcp.jpg)
+![PC-RRHH](../evidencias/31_rrhh_dhcp.jpg)
+![Pool RRHH](../evidencias/30_dhcp_pool_rrhh.jpg)
